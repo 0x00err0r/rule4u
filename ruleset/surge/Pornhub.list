@@ -1,0 +1,30 @@
+
+# NAME: Pornhub
+# AUTHOR: err0r
+# UPDATED: 2026-11-22
+# FORMAT: Surge Rule Set
+
+# ==========================================
+# 1. Pornhub Main Services
+# ==========================================
+DOMAIN-SUFFIX,pornhub.com
+DOMAIN-SUFFIX,pornhub.org
+DOMAIN-SUFFIX,pornhubpremium.com
+
+# ==========================================
+# 2. Video & Image CDN
+# ==========================================
+DOMAIN-SUFFIX,phncdn.com
+DOMAIN-SUFFIX,phprcdn.com
+
+# ==========================================
+# 3. Regional & Alternative Domains
+# ==========================================
+DOMAIN-SUFFIX,pornhub-deutsch.net
+DOMAIN-SUFFIX,porngub.com
+DOMAIN-SUFFIX,gaytube.com
+
+# ==========================================
+# 4. Official Merchandise
+# ==========================================
+DOMAIN-SUFFIX,pornhubapparel.com
