@@ -1,0 +1,47 @@
+
+# NAME: Cursor
+# AUTHOR: err0r
+# UPDATED: 2026-11-22
+# FORMAT: Surge Rule Set
+# SOURCE: Cursor Official Network Documentation
+
+# ==========================================
+# 1. Cursor Main Services
+# ==========================================
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursor-cdn.com
+
+# ==========================================
+# 2. Cursor Agent & Remote Infrastructure
+# ==========================================
+DOMAIN-SUFFIX,cursorvm.com
+
+# ==========================================
+# 3. Cursor Authentication
+# ==========================================
+DOMAIN,accounts.spacexsi.com
+DOMAIN,auth.grok.com
+DOMAIN,auth.grokusercontent.com
+DOMAIN,auth.grokipedia.com
+
+# Legacy / Alternative Authentication
+DOMAIN,accounts.spacex.ai
+DOMAIN,accounts.x.ai
+
+# ==========================================
+# 4. Cursor Updates & Extensions
+# ==========================================
+DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
+
+# ==========================================
+# 5. Cursor Agent Storage
+# ==========================================
+DOMAIN,agent-stores.s3.us-east-1.amazonaws.com
+DOMAIN,agent-stores.s3.amazonaws.com
+
+# ==========================================
+# 6. Cursor Remote SSH
+# ==========================================
+DOMAIN,cursor.blob.core.windows.net

@@ -1,0 +1,29 @@
+
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cursor.com",
+        "cursor.sh",
+        "cursorapi.com",
+        "cursor-cdn.com",
+        "cursorvm.com"
+      ]
+    },
+    {
+      "domain": [
+        "accounts.spacexsi.com",
+        "auth.grok.com",
+        "auth.grokusercontent.com",
+        "auth.grokipedia.com",
+        "accounts.spacex.ai",
+        "accounts.x.ai",
+        "anysphere-binaries.s3.us-east-1.amazonaws.com",
+        "agent-stores.s3.us-east-1.amazonaws.com",
+        "agent-stores.s3.amazonaws.com",
+        "cursor.blob.core.windows.net"
+      ]
+    }
+  ]
+}
