@@ -1,0 +1,21 @@
+
+# NAME: Microsoft Proxy
+# AUTHOR: err0r
+# UPDATED: 2026-11-24
+# FORMAT: Surge Rule Set
+
+# ==========================================
+# 1. Microsoft Copilot Consumer
+# ==========================================
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.com
+
+# ==========================================
+# 2. Microsoft 365 Copilot
+# ==========================================
+DOMAIN,copilot.cloud.microsoft
+
+# ==========================================
+# 3. Microsoft Designer AI
+# ==========================================
+DOMAIN,designer.microsoft.com

@@ -1,0 +1,59 @@
+
+# NAME: Microsoft Direct
+# AUTHOR: err0r
+# UPDATED: 2026-11-24
+# FORMAT: Surge Rule Set
+
+# ==========================================
+# 1. Windows Update
+# ==========================================
+DOMAIN-SUFFIX,windowsupdate.com
+DOMAIN-SUFFIX,update.microsoft.com
+DOMAIN-SUFFIX,delivery.mp.microsoft.com
+DOMAIN-SUFFIX,do.dsp.mp.microsoft.com
+
+# ==========================================
+# 2. Microsoft Download
+# ==========================================
+DOMAIN,download.microsoft.com
+DOMAIN,download.windowsupdate.com
+DOMAIN,packages.microsoft.com
+
+# ==========================================
+# 3. Microsoft Store
+# ==========================================
+DOMAIN,displaycatalog.mp.microsoft.com
+DOMAIN,storeedgefd.dsx.mp.microsoft.com
+DOMAIN,storesdk.dsx.mp.microsoft.com
+
+# ==========================================
+# 4. Microsoft Edge Updates
+# ==========================================
+DOMAIN,msedge.api.cdp.microsoft.com
+
+# ==========================================
+# 5. Microsoft 365 Update CDN
+# ==========================================
+DOMAIN-SUFFIX,officecdn.microsoft.com
+DOMAIN-SUFFIX,cdn.office.net
+
+# ==========================================
+# 6. Microsoft 365 China / 21Vianet
+# ==========================================
+DOMAIN-SUFFIX,sharepoint.cn
+DOMAIN-SUFFIX,partner.outlook.cn
+DOMAIN-SUFFIX,partner.officewebapps.cn
+DOMAIN-SUFFIX,partner.microsoftonline.cn
+DOMAIN-SUFFIX,windowsazure.cn
+DOMAIN-SUFFIX,chinacloudapi.cn
+DOMAIN-SUFFIX,chinacloud-mobile.cn
+DOMAIN-SUFFIX,azure-mobile.cn
+DOMAIN-SUFFIX,office365-net.cn
+
+# ==========================================
+# 7. China Authentication Assets
+# ==========================================
+DOMAIN-SUFFIX,msauth.cn
+DOMAIN-SUFFIX,msauthimages.cn
+DOMAIN-SUFFIX,msftauth.cn
+DOMAIN-SUFFIX,msftauthimages.cn
