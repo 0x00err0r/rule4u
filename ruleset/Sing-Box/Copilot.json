@@ -1,0 +1,22 @@
+
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "copilot.microsoft.com",
+        "copilot.cloud.microsoft",
+        "cr.m365copilotapp.svc.cloud.microsoft",
+        "m365.cloud.microsoft",
+        "substrate.svc.cloud.microsoft",
+        "edgeservices.bing.com",
+        "designer.microsoft.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "copilot.com"
+      ]
+    }
+  ]
+}

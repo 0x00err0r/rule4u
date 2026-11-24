@@ -1,0 +1,42 @@
+
+# NAME: Microsoft Copilot
+# AUTHOR: err0r
+# UPDATED: 2026-11-24
+# FORMAT: Clash / Mihomo Classical
+# SOURCE: Microsoft Learn
+# POLICY: Copilot
+
+payload:
+
+  # ==========================================
+  # 1. Microsoft Copilot Consumer
+  # ==========================================
+  - DOMAIN,copilot.microsoft.com
+  - DOMAIN-SUFFIX,copilot.com
+
+  # ==========================================
+  # 2. Microsoft 365 Copilot
+  # ==========================================
+  - DOMAIN,copilot.cloud.microsoft
+  - DOMAIN,cr.m365copilotapp.svc.cloud.microsoft
+  - DOMAIN,m365.cloud.microsoft
+
+  # ==========================================
+  # 3. Copilot Realtime / WebSocket
+  # ==========================================
+  - DOMAIN,substrate.svc.cloud.microsoft
+
+  # ==========================================
+  # 4. Microsoft Edge Copilot
+  # ==========================================
+  - DOMAIN,edgeservices.bing.com
+
+  # ==========================================
+  # 5. Microsoft Designer AI
+  # ==========================================
+  - DOMAIN,designer.microsoft.com
+
+  # ==========================================
+  # 6. Optional Legacy Copilot Service
+  # ==========================================
+  # - DOMAIN,sydney.bing.com
