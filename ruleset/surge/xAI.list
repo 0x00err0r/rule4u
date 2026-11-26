@@ -1,0 +1,6 @@
+# NAME: xAI (Grok)
+# 需放在 X.list 之前
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN,grok.x.com

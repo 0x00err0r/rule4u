@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "grok.x.com"
+      ],
+      "domain_suffix": [
+        "grok.com",
+        "x.ai",
+        "grokipedia.com"
+      ]
+    }
+  ]
+}

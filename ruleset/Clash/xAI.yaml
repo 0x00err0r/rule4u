@@ -1,0 +1,7 @@
+# NAME: xAI
+# behavior: classical
+payload:
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN,grok.x.com
