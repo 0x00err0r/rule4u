@@ -1,5 +1,9 @@
 # NAME: xAI
-# behavior: classical
+# AUTHOR: err0r
+# UPDATED: 2026-11-26
+# FORMAT: Clash (mihomo) Rule Provider
+# PRIORITY: xAI > X
+
 payload:
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,x.ai

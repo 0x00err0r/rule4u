@@ -1,14 +1,19 @@
+// NAME: xAI
+// AUTHOR: err0r
+// UPDATED: 2026-11-26
+// FORMAT: sing-box Rule Set
+// PRIORITY: xAI > X
 {
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "grok.x.com"
-      ],
       "domain_suffix": [
         "grok.com",
         "x.ai",
         "grokipedia.com"
+      ],
+      "domain": [
+        "grok.x.com"
       ]
     }
   ]

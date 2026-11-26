@@ -1,5 +1,9 @@
-# NAME: xAI (Grok)
-# 需放在 X.list 之前
+# NAME: xAI
+# AUTHOR: err0r
+# UPDATED: 2026-11-26
+# FORMAT: Surge Rule Set
+# PRIORITY: xAI > X
+
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grokipedia.com
