@@ -1,0 +1,16 @@
+# NAME: Perplexity
+# AUTHOR: err0r
+# UPDATED: 2026-11-27
+# FORMAT: Surge Rule Set
+# PRIORITY: Perplexity > AWS / CDN / Global / FINAL
+
+# Main service, API, static assets and official short links
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai
+
+# Dedicated image delivery and attachment storage hosts
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,ppl-ai-sandbox-file-upload.s3.amazonaws.com
+DOMAIN,ppl-ai-experimental-file-upload.s3.amazonaws.com

@@ -1,0 +1,14 @@
+# NAME: Perplexity
+# AUTHOR: err0r
+# UPDATED: 2026-11-27
+# FORMAT: Clash (mihomo) Rule Provider
+# PRIORITY: Perplexity > AWS / CDN / Global / FINAL
+
+payload:
+  - "DOMAIN-SUFFIX,perplexity.ai"
+  - "DOMAIN-SUFFIX,perplexity.com"
+  - "DOMAIN-SUFFIX,pplx.ai"
+  - "DOMAIN,pplx-res.cloudinary.com"
+  - "DOMAIN,ppl-ai-file-upload.s3.amazonaws.com"
+  - "DOMAIN,ppl-ai-sandbox-file-upload.s3.amazonaws.com"
+  - "DOMAIN,ppl-ai-experimental-file-upload.s3.amazonaws.com"

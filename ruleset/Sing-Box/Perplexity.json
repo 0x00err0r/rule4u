@@ -1,0 +1,24 @@
+// NAME: Perplexity
+// AUTHOR: err0r
+// UPDATED: 2026-11-27
+// FORMAT: sing-box Rule Set
+// PRIORITY: Perplexity > AWS / CDN / Global / FINAL
+
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "pplx-res.cloudinary.com",
+        "ppl-ai-file-upload.s3.amazonaws.com",
+        "ppl-ai-sandbox-file-upload.s3.amazonaws.com",
+        "ppl-ai-experimental-file-upload.s3.amazonaws.com"
+      ],
+      "domain_suffix": [
+        "perplexity.ai",
+        "perplexity.com",
+        "pplx.ai"
+      ]
+    }
+  ]
+}
